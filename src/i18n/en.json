@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "blogs": "Blogs",
+    "contact": "Contact"
+  },
+  "hero": {
+    "label": "ARTISTIC WEAVING EXPERTISE",
+    "title": "Nesavalargalin Tholan",
+    "tagline": "Heritage Weaving, Reimagined Through Innovation",
+    "subtitle": "Handwoven with care, crafted with tradition",
+    "ctaPrimary": "Explore Services",
+    "intro": "Built for the long haul, Delivering high-performance industrial machinery and powerloom solutions. We combine engineering excellence with durability to power the textile industry forward.",
+    "ctaSecondary": "Get in Touch"
+  },
+  "features": {
+  "qualityTitle": "Premium Quality",
+  "qualityDesc": "Heavy-duty performance built to last.",
+  "techTitle": "Modern Tech",
+  "techDesc": "Blending traditional weaving with smart engineering.",
+  "globalTitle": "Seamless Integration",
+  "globalDesc": "Seamless integration with your existing production line.",
+  "serviceTitle": "Trusted Service",
+  "serviceDesc": "Always-ready service to keep your looms running."
+},
+"about": {
+  "eyebrow": "ABOUT NESAVAALARGALIN THOLAN",
+  "heroTitle1": "Rooted in Experience.",
+  "heroTitle2": "Driven by Excellence.",
+  "heroDesc": "Bringing together decades of weaving knowledge, technical expertise, and a commitment to the textile industry.",
+
+  "storyLabel": "OUR STORY",
+  "storyHeading1": "The Story Behind",
+  "storyHeading2": "Nesavaalargalin Tholan",
+  "storyP1": "Nesavaalargalin Tholan represents a deep understanding of the weaving industry, built upon more than three decades of practical experience.",
+  "storyP2": "Established with a vision to bring industry knowledge, technical expertise, and dependable solutions together, we focus on serving the evolving needs of the powerloom and textile sector.",
+  "storyP3": "Our foundation comes from years of hands-on involvement in weaving, fabric production, saree manufacturing, and machinery operations.",
+  "experienceYears": "Years of Industry Experience",
+
+  "commitmentLabel": "OUR COMMITMENT",
+  "commitmentHeading1": "Building Trust Through",
+  "commitmentHeading2": " Experience.",
+  "commitmentP1": "At Nesavaalargalin Tholan, our commitment is to bring valuable industry knowledge to every customer interaction. We aim to support textile businesses with dependable solutions, honest guidance, and a clear understanding of their requirements.",
+  "commitmentP2": "By combining decades of experience with a forward-looking approach, we strive to contribute to the evolving needs of the weaving and textile industry."
+},
+"services": {
+"label": "Reliable Solutions",
+"title": "Our Services",
+  "description": "31 years of trusted expertise in powerloom and jacquard solutions.",
+  "exploreMore": "Explore All Services",
+"exploreBtn": "Explore All Services",
+
+  "items": {
+    "jacquard": {
+      "title": "Jacquard Machine Service",
+      "desc": "Expert servicing and repair for all jacquard machines."
+    },
+    "newSales": {
+      "title": "New Machine Sales",
+      "desc": "Sale of new powerloom and jacquard machinery."
+    },
+    "secondHand": {
+      "title": "Second-Hand Machine Sales",
+      "desc": "Quality-tested second-hand machines at best prices."
+    },
+    "newRagam": {
+      "title": "New Ragam Setup",
+      "desc": "Complete setup for new ragam designs and patterns."
+    },
+    "oldRagam": {
+      "title": "Old Ragam Troubleshooting",
+      "desc": "Fast diagnosis and repair for old ragam issues."
+    },
+    "extraWide": {
+  "title": "Custom Ragam Solutions",
+  "desc": "Tailored weaving patterns and expert design consultation."
+},
+    "complete": {
+      "title": "Complete Powerloom Services",
+      "desc": "End-to-end powerloom solutions under one roof."
+    }
+  }
+},
+  "blogs": {
+    "label": "From the Loom",
+    "title": "Our Blog",
+    "description": "Stories, techniques and insights from the world of handloom."
+  },
+"contact": {
+  "label": "GET IN TOUCH",
+  "title": "Let's Collaborate",
+  "description": "Have a question or a custom request? We'd love to hear from you.",
+  "socialTitle": "FOLLOW OUR JOURNEY",
+  "socialSubtitle": "Connect with us on social media",
+  "detailsTitle": "REACH US",
+"detailsSubtitle": "We're here to help — reach out anytime",
+"mapTitle": "FIND US",
+"mapSubtitle": "Visit our workshop — we'd love to meet you",
+  "phone": "Call Us",
+  "email": "Email Us",
+  "hours": "Working Hours",
+  "hoursValue": "Mon - Sun: 9 AM – 7 PM",
+
+  "addressTitle": "Visit Our Workspace",
+  "address": "Coimbatore, Tamil Nadu – 641004"
+},
+  "form": {
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email (optional)",
+    "serviceType": "Service Type",
+    "message": "Your Message / Requirements",
+    "submit": "Submit Request",
+    "submitting": "Submitting...",
+    "success": "Your request has been submitted! We'll contact you soon.",
+    "error": "Something went wrong. Please try again."
+  },
+  "social": {
+  "instagram": "Instagram",
+  "facebook": "Facebook",
+  "whatsapp": "WhatsApp",
+  "youtube": "YouTube"
+},
+"footer": {
+  "rights": "All rights reserved.",
+  "developedBy": "Developed by"
+
+}
+
+}
