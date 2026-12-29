@@ -22,7 +22,7 @@ export default function App() {
       >
         <Routes>
           {/* Default — Dashboard */}
-          <Route path="/" element={<Navigate to="/admin/dashboard" replace />} />
+          <Route path="/" element={<Navigate to="/admin" replace />} />
           <Route path="/admin" element={<Dashboard />} />
           <Route path="/admin/blogs" element={<Blogs />} />
 
