@@ -18,7 +18,6 @@ const Blogs = () => {
     link_title_ta: "",
   });
 
-  // ===== Fetch =====
   const fetchBlogs = async () => {
     try {
       const res = await axios.get(`${API}/blogs`);
@@ -50,7 +49,6 @@ const Blogs = () => {
     setEditingId(null);
   };
 
-  // ===== Submit =====
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
@@ -66,7 +64,6 @@ const Blogs = () => {
     }
   };
 
-  // ===== Edit =====
   const handleEdit = (blog) => {
     setForm({
       type: blog.type || "comment",
@@ -81,7 +78,6 @@ const Blogs = () => {
     setEditingId(blog._id);
   };
 
-  // ===== Delete =====
   const handleDelete = async (id) => {
     if (!window.confirm("Delete this?")) return;
     try {
@@ -106,11 +102,9 @@ const Blogs = () => {
           <h1>Manage Comments & Links</h1>
         </div>
 
-        {/* Form */}
         <form className="admin-blog-form" onSubmit={handleSubmit}>
           <h2>{editingId ? "Edit" : "Add New"}</h2>
 
-          {/* Type Toggle */}
           <div className="type-toggle">
             <button
               type="button"
@@ -181,47 +175,48 @@ const Blogs = () => {
           </div>
         </form>
 
-        {/* List */}
         <div className="admin-blog-list">
           <h2>All Items ({blogs.length})</h2>
           {blogs.length === 0 ? (
             <p className="no-blogs">No items yet.</p>
           ) : (
-            blogs.map((blog) => (
-              <div key={blog._id} className="admin-blog-item">
-                <div className="admin-blog-item-content">
-                  {blog.type === "link" ? (
-                    <>
-                      <div className="admin-blog-item-platform">
-                        {platformIcon(blog.platform)} {blog.platform}
-                      </div>
-                      <p className="admin-blog-item-en">{blog.link_title || blog.link}</p>
-                      <p className="admin-blog-item-ta">{blog.link_title_ta}</p>
-                    </>
-                  ) : (
-                    <>
-                      <p className="admin-blog-item-en">{blog.comment_en}</p>
-                      <p className="admin-blog-item-ta">{blog.comment_ta}</p>
-                      <div className="admin-blog-item-meta">
-                        <span className="admin-blog-rating">
-                          {[...Array(blog.rating || 5)].map((_, i) => (
-                            <FaStar key={i} />
-                          ))}
-                        </span>
-                      </div>
-                    </>
-                  )}
+            <div className="admin-blog-list-scroll">
+              {blogs.map((blog) => (
+                <div key={blog._id} className="admin-blog-item">
+                  <div className="admin-blog-item-content">
+                    {blog.type === "link" ? (
+                      <>
+                        <div className="admin-blog-item-platform">
+                          {platformIcon(blog.platform)} {blog.platform}
+                        </div>
+                        <p className="admin-blog-item-en">{blog.link_title || blog.link}</p>
+                        <p className="admin-blog-item-ta">{blog.link_title_ta}</p>
+                      </>
+                    ) : (
+                      <>
+                        <p className="admin-blog-item-en">{blog.comment_en}</p>
+                        <p className="admin-blog-item-ta">{blog.comment_ta}</p>
+                        <div className="admin-blog-item-meta">
+                          <span className="admin-blog-rating">
+                            {[...Array(blog.rating || 5)].map((_, i) => (
+                              <FaStar key={i} />
+                            ))}
+                          </span>
+                        </div>
+                      </>
+                    )}
+                  </div>
+                  <div className="admin-blog-item-actions">
+                    <button className="btn-edit" onClick={() => handleEdit(blog)}>
+                      <FaEdit />
+                    </button>
+                    <button className="btn-delete" onClick={() => handleDelete(blog._id)}>
+                      <FaTrash />
+                    </button>
+                  </div>
                 </div>
-                <div className="admin-blog-item-actions">
-                  <button className="btn-edit" onClick={() => handleEdit(blog)}>
-                    <FaEdit />
-                  </button>
-                  <button className="btn-delete" onClick={() => handleDelete(blog._id)}>
-                    <FaTrash />
-                  </button>
-                </div>
-              </div>
-            ))
+              ))}
+            </div>
           )}
         </div>
       </div>
@@ -256,7 +251,6 @@ const Blogs = () => {
           margin-bottom: 20px;
         }
 
-        /* Type Toggle */
         .type-toggle {
           display: flex;
           gap: 8px;
@@ -274,9 +268,9 @@ const Blogs = () => {
           transition: all 0.3s ease;
         }
         .type-toggle button.active {
-          background: #1E6F5C;
+          background: linear-gradient(135deg, #B5663F 0%, #9A5232 100%);
           color: #fff;
-          border-color: #1E6F5C;
+          border-color: #fff;
         }
 
         .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
@@ -299,24 +293,24 @@ const Blogs = () => {
         }
         .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
           outline: none;
-          border-color: #1E6F5C;
+          border-color: #9A5232;
         }
         .form-actions { display: flex; gap: 12px; margin-top: 20px; }
         .btn-submit {
           display: flex;
           align-items: center;
           gap: 8px;
-          background: #1E6F5C;
+          background: linear-gradient(135deg, #B5663F 0%, #9A5232 100%);
           color: #fff;
           padding: 12px 28px;
           border-radius: 999px;
           font-family: "Cinzel", serif;
           font-weight: 600;
           cursor: pointer;
-          border: none;
+          border: 1.5px solid #fff;
           transition: all 0.3s ease;
         }
-        .btn-submit:hover { background: #14503F; transform: translateY(-2px); }
+        .btn-submit:hover { background: linear-gradient(135deg, #9A5232 0%, #6B2737 100%); transform: translateY(-2px); }
         .btn-cancel {
           background: transparent;
           color: #6B7A6E;
@@ -339,6 +333,16 @@ const Blogs = () => {
           margin-bottom: 20px;
         }
         .no-blogs { text-align: center; color: #6B7A6E; padding: 20px; }
+
+        .admin-blog-list-scroll {
+          max-height: 420px;
+          overflow-y: auto;
+          padding-right: 8px;
+        }
+        .admin-blog-list-scroll::-webkit-scrollbar { width: 8px; }
+        .admin-blog-list-scroll::-webkit-scrollbar-track { background: #F6F8F2; border-radius: 4px; }
+        .admin-blog-list-scroll::-webkit-scrollbar-thumb { background: #C9A227; border-radius: 4px; }
+        .admin-blog-list-scroll::-webkit-scrollbar-thumb:hover { background: #B5663F; }
 
         .admin-blog-item {
           display: flex;
@@ -386,8 +390,8 @@ const Blogs = () => {
           font-size: 14px;
           transition: all 0.3s ease;
         }
-        .btn-edit { background: #E8F0EC; color: #1E6F5C; }
-        .btn-edit:hover { background: #1E6F5C; color: #fff; }
+        .btn-edit { background: #FDF0E8; color: #B5663F; }
+        .btn-edit:hover { background: linear-gradient(135deg, #B5663F 0%, #9A5232 100%); color: #fff; }
         .btn-delete { background: #FEF2F2; color: #dc2626; }
         .btn-delete:hover { background: #dc2626; color: #fff; }
 
@@ -395,6 +399,7 @@ const Blogs = () => {
           .admin-blogs { padding: 20px 14px; }
           .admin-blog-form, .admin-blog-list { padding: 20px; }
           .admin-blog-item { flex-direction: column; align-items: flex-start; }
+          .admin-blog-list-scroll { max-height: 360px; }
         }
       `}</style>
     </div>
